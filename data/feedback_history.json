@@ -1,0 +1,147 @@
+[
+  {
+    "timestamp": "2026-06-12T14:58:22.921049",
+    "video_id": "902835b2-8a8a-4a7c-bf37-8c2ee45f5aa6",
+    "feedback": {
+      "category": "general",
+      "score": 6,
+      "severity": "medium",
+      "feedback": "The athlete demonstrates a solid foundation in volleyball technique but shows inconsistencies in approach timing and arm swing coordination. The jump height is adequate, but landing mechanics could be improved to reduce injury risk. Contact point is slightly behind ideal, affecting shot power and accuracy.",
+      "fix": "Focus on synchronizing the approach steps with the arm swing to maximize momentum. Emphasize jumping explosively and landing softly with bent knees to absorb impact. Work on contacting the ball slightly higher and in front of the body to improve control and power.",
+      "drill": "Practice approach and arm swing timing using shadow swings without the ball, followed by controlled hitting drills focusing on contact point and jump height. Incorporate landing drills emphasizing knee bend and balance."
+    }
+  },
+  {
+    "timestamp": "2026-06-12T15:10:18.357752",
+    "video_id": "902835b2-8a8a-4a7c-bf37-8c2ee45f5aa6",
+    "feedback": {
+      "category": "approach_timing",
+      "score": 5,
+      "severity": "medium",
+      "feedback": "The approach timing is inconsistent, sometimes rushing the last step which affects the jump height and arm swing coordination.",
+      "fix": "Focus on a smooth, rhythmic approach with a controlled last two steps to optimize jump height and timing.",
+      "drill": "Practice the 3-step approach drill without the ball, emphasizing consistent foot placement and timing before adding the jump and arm swing."
+    }
+  },
+  {
+    "timestamp": "2026-06-12T15:38:50.929926",
+    "video_id": null,
+    "feedback": {
+      "type": "chat",
+      "message": "Hi there! How can I assist you with your volleyball skills today?"
+    }
+  },
+  {
+    "timestamp": "2026-06-12T15:39:31.608348",
+    "video_id": "3fda06ba-aa17-49a6-8f1b-247e43f3861e",
+    "feedback": {
+      "type": "feedback",
+      "category": "jump_mechanics",
+      "score": 6,
+      "severity": "medium",
+      "feedback": "Your jump depth shows some inconsistency. At times, you are not fully utilizing your knee bend and arm swing to generate maximum vertical lift, which limits your jump height and power.",
+      "fix": "Focus on a deeper knee bend during your approach and coordinate a strong, fast arm swing to propel yourself higher. Engage your core and explode upward with your legs.",
+      "drill": "Try repeated jump squats focusing on depth and explosive power, and practice approach jumps emphasizing knee bend and arm swing timing."
+    }
+  },
+  {
+    "timestamp": "2026-06-12T15:41:55.598299",
+    "video_id": "3fda06ba-aa17-49a6-8f1b-247e43f3861e",
+    "feedback": {
+      "type": "feedback",
+      "category": "general",
+      "score": 6,
+      "severity": "medium",
+      "feedback": "The athlete shows good enthusiasm and basic technique, but there are inconsistencies in approach timing and arm swing mechanics that reduce power and control.",
+      "fix": "Focus on synchronizing the last two steps of the approach to build momentum and timing the arm swing to peak at contact for maximum power.",
+      "drill": "Practice the 3-step approach drill emphasizing rhythm and arm swing timing, followed by hitting against a target to improve accuracy and power."
+    }
+  },
+  {
+    "timestamp": "2026-06-12T15:48:27.216357",
+    "video_id": null,
+    "feedback": {
+      "type": "chat",
+      "message": "Hi there! How can I assist you with your volleyball skills today?"
+    }
+  },
+  {
+    "timestamp": "2026-06-12T15:48:36.478108",
+    "video_id": null,
+    "feedback": {
+      "type": "chat",
+      "message": "I can't process video uploads directly, but you can describe your volleyball technique or any specific issues you're facing, and I'll be happy to help!"
+    }
+  },
+  {
+    "timestamp": "2026-06-12T15:49:07.015152",
+    "video_id": "9d604576-1858-47c4-b58a-82c8971efeb4",
+    "feedback": {
+      "type": "chat",
+      "message": "Hi! If you'd like me to analyze or give feedback on your arm swing, just let me know. I'm here to help with any volleyball technique questions!"
+    }
+  },
+  {
+    "timestamp": "2026-06-12T15:49:21.403808",
+    "video_id": "9d604576-1858-47c4-b58a-82c8971efeb4",
+    "feedback": {
+      "type": "chat",
+      "message": "Sure! If you'd like, you can share details or ask for an analysis of your arm swing, and I'll be happy to help."
+    }
+  },
+  {
+    "timestamp": "2026-06-12T15:52:37.123728",
+    "video_id": null,
+    "feedback": {
+      "type": "chat",
+      "message": "Hi there! Ready to spike your volleyball skills today? How can I assist you?"
+    }
+  },
+  {
+    "timestamp": "2026-06-12T15:53:03.053647",
+    "video_id": null,
+    "feedback": {
+      "type": "feedback",
+      "category": "arm_swing",
+      "score": 6,
+      "severity": "medium",
+      "feedback": "Your arm swing shows good intent, but your elbow tends to drop slightly below the ideal height during the swing. Keeping your elbow higher ensures better power and control when hitting.",
+      "fix": "Focus on keeping your hitting elbow at or above shoulder level throughout the swing. Practice swinging with a towel or light ball to reinforce the correct elbow position.",
+      "drill": "Perform the 'High Elbow Arm Swing Drill': Stand in front of a mirror, raise your elbow to shoulder height, and practice the arm swing slowly, ensuring the elbow stays high. Repeat 3 sets of 10 swings."
+    }
+  },
+  {
+    "timestamp": "2026-06-12T15:54:56.329876",
+    "video_id": null,
+    "feedback": {
+      "type": "chat",
+      "message": "Hi there! How can I assist you with your volleyball skills today?"
+    }
+  },
+  {
+    "timestamp": "2026-06-12T15:55:07.477993",
+    "video_id": null,
+    "feedback": {
+      "type": "feedback",
+      "category": "arm_swing",
+      "score": 6,
+      "severity": "medium",
+      "feedback": "Your arm swing shows good effort but lacks fluidity and full extension. The swing appears a bit rushed, which can reduce power and control.",
+      "fix": "Focus on a smooth, continuous motion from the shoulder through the wrist, fully extending your hitting arm at contact. Practice slowing down your swing to ensure proper mechanics before increasing speed.",
+      "drill": "Try the 'shadow swing' drill: without a ball, practice your arm swing in slow motion, emphasizing full extension and a relaxed wrist. Gradually increase speed while maintaining form."
+    }
+  },
+  {
+    "timestamp": "2026-06-12T16:04:53.942909",
+    "video_id": "1ee9908e-f45a-426c-8439-01ab09a410b9",
+    "feedback": {
+      "type": "feedback",
+      "category": "arm_swing",
+      "score": 6,
+      "severity": "medium",
+      "feedback": "Focusing on maintaining elbow height during the arm swing is crucial for generating power and control. Keeping the elbow at or slightly above shoulder level throughout the swing helps create a whip-like motion that maximizes hitting velocity and accuracy.",
+      "fix": "Emphasize a high elbow position during the backswing and through contact. Avoid dropping the elbow too low as it reduces arm speed and power. Practice slow-motion swings to ingrain the correct elbow path.",
+      "drill": "Perform wall swings: stand close to a wall and practice swinging your hitting arm with the elbow consistently at shoulder height, ensuring the arm does not drop. This drill builds muscle memory for proper elbow positioning."
+    }
+  }
+]
