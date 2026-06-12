@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>VideoVolleybot</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        #chat-container {
+            border: 1px solid #ccc;
+            height: 400px;
+            overflow-y: auto;
+            padding: 10px;
+            margin-bottom: 15px;
+        }
+
+        .message {
+            margin: 10px 0;
+        }
+
+        .user {
+            color: blue;
+            font-weight: bold;
+        }
+
+        .bot {
+            color: green;
+            font-weight: bold;
+        }
+
+        #input-container {
+            display: flex;
+            gap: 10px;
+        }
+
+        #message-input {
+            flex: 1;
+            padding: 10px;
+        }
+
+        button {
+            padding: 10px;
+            cursor: pointer;
+        }
+
+        #video-preview {
+            width: 100%;
+            margin-top: 20px;
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>🏐 VideoVolleybot</h1>
+
+<div id="chat-container">
+    <div class="message">
+        <span class="bot">VideoVolleybot:</span>
+        Upload a volleyball hitting video and ask questions.
+    </div>
+</div>
+
+<input type="file" id="video-upload" accept="video/*">
+
+<video id="video-preview" controls></video>
+
+<br><br>
+
+<div id="input-container">
+    <input type="text" id="message-input" placeholder="Ask something...">
+    <button onclick="sendMessage()">Send</button>
+</div>
+
+<script>
+
+let currentVideoId = null;
+
+const videoUpload = document.getElementById("video-upload");
+const videoPreview = document.getElementById("video-preview");
+
+
+// -----------------------
+// Upload video
+// -----------------------
+videoUpload.addEventListener("change", async function () {
+
+    const file = this.files[0];
+    if (!file) return;
+
+    const url = URL.createObjectURL(file);
+    videoPreview.src = url;
+    videoPreview.style.display = "block";
+
+    const formData = new FormData();
+    formData.append("file", file);
+
+    const res = await fetch("http://127.0.0.1:8000/upload-video", {
+        method: "POST",
+        body: formData
+    });
+
+    const data = await res.json();
+    currentVideoId = data.video_id;
+
+    console.log("Uploaded video:", currentVideoId);
+});
+
+
+// -----------------------
+// Chat
+// -----------------------
+async function sendMessage() {
+
+    const input = document.getElementById("message-input");
+    const chat = document.getElementById("chat-container");
+
+    const message = input.value.trim();
+    if (!message) return;
+
+    chat.innerHTML += `
+        <div class="message">
+            <span class="user">You:</span> ${message}
+        </div>
+    `;
+
+    input.value = "";
+
+    const res = await fetch("http://127.0.0.1:8000/chat", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+            message: message,
+            video_id: currentVideoId
+        })
+    });
+
+    const data = await res.json();
+
+    chat.innerHTML += `
+        <div class="message">
+            <span class="bot">VideoVolleybot:</span> ${data.reply}
+        </div>
+    `;
+
+    chat.scrollTop = chat.scrollHeight;
+}
+
+</script>
+
+</body>
+</html>
